@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: system-ui, sans-serif;
+}
+
+.builder {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top Bar */
+.topbar {
+  height: 50px;
+  background: #111;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px;
+}
+
+.topbar button {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Main Area */
+.main {
+  flex: 1;
+  display: flex;
+  overflow: hidden; /* 🔑 prevents page scroll */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: #f9fafb;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h4 {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.blocks-scroll {
+  flex: 1;
+  overflow-y: auto; /* 🔑 only blocks scroll */
+  padding: 10px;
+}
+
+/* Editor */
+.editor {
+  flex: 1;
+}
+
+/* Styles Panel */
+.styles {
+  width: 280px;
+  background: #f9fafb;
+  border-left: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+}
+
+.styles h4 {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Canvas helpers */
+.box {
+  min-height: 60px;
+  padding: 16px;
+  border: 1px dashed #bbb;
+}
